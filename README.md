@@ -34,7 +34,7 @@ while (alive) {
 
 ### 🎯 DSA Arsenal
 - 🧩 Daily problem-solving grind on **LeetCode**
-- 📐 Strong footing in C++ for competitive-style logic
+- 📐 Strong footing in Python for competitive-style logic
 - 🔍 Core focus: arrays, recursion, graphs & DP
 - 🏗️ Applying algorithmic thinking to real systems (see: Shell Interpreter)
 
