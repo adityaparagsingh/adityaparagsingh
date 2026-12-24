@@ -1,121 +1,65 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6366F1,100:8B5CF6&height=200&section=header&text=Aditya%20Parag%20Singh&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Data%20Science%20%7C%20Full%20Stack%20Development&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:22D3EE,50:6366F1,100:8B5CF6\&height=200\&section=header\&text=Aditya%20Parag%20Singh\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=AI%20%7C%20Data%20Science%20%7C%20Full%20Stack%20Development\&descAlignY=58\&descSize=16)" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Hey, I'm Aditya">
+</picture>
 
-# Hey there! I'm Aditya 👋
+<a href="https://github.com/adityaparagsingh">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="17%" alt="GitHub"></picture>
+</a>
+&nbsp;
+<a href="https://leetcode.com/u/adityaparagsingh/">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="19%" alt="LeetCode"></picture>
+</a>
 
-### Computer Engineering Student | AI/ML Enthusiast | Developer
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-*Building, breaking, learning, and pushing code every day.*
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/adityaparagsingh/DSA-sheet-Leetcode-Oriented">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dsa-sheet-dark.svg"><img src="assets/project-dsa-sheet-light.svg" width="49%" alt="DSA Sheet"></picture>
+</a>
+<a href="https://github.com/adityaparagsingh?tab=repositories">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-house-price-dark.svg"><img src="assets/project-house-price-light.svg" width="49%" alt="House Price Prediction"></picture>
+</a>
 
-\
+<a href="https://github.com/adityaparagsingh?tab=repositories">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-f1-insight-dark.svg"><img src="assets/project-f1-insight-light.svg" width="49%" alt="F1 Insight"></picture>
+</a>
+<a href="https://github.com/adityaparagsingh?tab=repositories">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sales-dashboard-dark.svg"><img src="assets/project-sales-dashboard-light.svg" width="49%" alt="Sales Analytics Dashboard"></picture>
+</a>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-\</div>
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=adityaparagsingh&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" width="49%" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaparagsingh&layout=compact&theme=transparent&hide_border=true" width="49%" alt="Top languages">
 
-## 🚀 About Me
+</div>
 
-- 🎓 Pursuing B.Tech in **Computer Engineering**.
-- 🤖 Exploring **Artificial Intelligence, Machine Learning & Data Science**.
-- 🌐 Building applications using the **MERN Stack**.
-- 🧠 Practicing DSA and solving problems on **LeetCode & GeeksforGeeks**.
-- 🐍 Working with Python, Pandas, NumPy, Matplotlib and Scikit-learn.
-- 📊 Interested in Data Analytics, Predictive Modelling and RAG-based applications.
-- 💻 Turning ideas into projects, one commit at a time.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Consistency"></picture>
 
-**Current mindset:** Learn → Build → Debug → Repeat.
+<div align="center">
+<a href="https://github.com/adityaparagsingh?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="220" alt="All repositories"></picture></a>
+&nbsp;
+<a href="https://leetcode.com/u/adityaparagsingh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="220" alt="LeetCode profile"></picture></a>
+</div>
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,c,java,js,sql](https://skillicons.dev/icons?i=python,cpp,c,java,js,sql)" /> \</p>
-
-### Web Development
-
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,firebase,vite](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,firebase,vite)" /> \</p>
-
-### Data Science & AI/ML
-
-\<p> \<img src="[https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch](https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch)" /> \</p>
-
-`Pandas` • `NumPy` • `Matplotlib` • `Seaborn` • `Scikit-learn` • `LangChain` • `RAG` • `Vector Databases`
-
-### Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,anaconda,blender,figma,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,anaconda,blender,figma,postman,linux)" />
-\</p>
+</div>
 
 ---
 
-## 📌 Featured Projects
+## Personalize these project links
 
-| Project                                                                      | Description                                                               | Tech Stack                   |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---------------------------- |
-| [DSA Sheet](https://github.com/adityaparagsingh/DSA-sheet-Leetcode-Oriented) | Topic-wise curated DSA questions for LeetCode practice.                   | Python, DSA                  |
-| House Price Prediction                                                       | California housing price prediction using ML pipelines and Random Forest. | Python, Scikit-learn, Pandas |
-| Sales Analytics Dashboard                                                    | Interactive sales analytics dashboard.                                    | React, JavaScript, CSS       |
-| F1 Insight                                                                   | Formula 1 data analysis and visualization platform.                       | React, FastAPI, Python       |
-| Sehat Setu                                                                   | Healthcare-focused project developed for Smart India Hackathon.           | Web Development              |
+The DSA Sheet link is your known repository. The other project cards currently point to your repositories page because I don't have their exact repository URLs. Replace those links with the corresponding project URLs when ready.
 
----
+## Snake contribution animation (optional)
 
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=adityaparagsingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=adityaparagsingh\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adityaparagsingh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=adityaparagsingh\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=adityaparagsingh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=adityaparagsingh\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🐍 Contribution Graph
-
-\<div align="center">
-
-
-
-\</div>
-
----
-
-## 🎯 Current Goals
-
-- [ ] Master Data Structures & Algorithms.
-- [ ] Build production-ready AI/ML projects.
-- [ ] Explore Generative AI and RAG architectures.
-- [ ] Become proficient in Full Stack Development.
-- [ ] Contribute to Open Source.
-- [ ] Keep learning and shipping projects.
-
----
-
-## 🤝 Let's Connect
-
-\<div align="center">
-
-
-
-
-
-**Always open to learning, collaborating and building something interesting!**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6366F1,100:8B5CF6&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:22D3EE,50:6366F1,100:8B5CF6\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+To add the animated snake from your earlier README, create `.github/workflows/snake.yml` and use a GitHub Action such as `Platane/snk` to generate `output/github-snake-dark.svg`, then reference it here.
+iv>
 
 
 <!-- ![Banner](./githubbanner.png)
