@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="1200" height="300" rx="34" fill="#191B22"/>
+<circle cx="1110" cy="15" r="170" fill="#294A83" opacity=".8" filter="url(#blur)"/>
+<circle cx="80" cy="260" r="100" fill="url(#g)" opacity=".18"/>
+<path d="M115 70 C145 28 195 28 225 70 C270 72 290 112 268 148 C290 190 260 232 220 230 C190 270 145 260 125 230 C80 235 52 200 70 160 C42 120 70 80 115 70Z" fill="url(#g)" opacity=".95"/>
+<text x="330" y="90" font-family="Inter,Arial,sans-serif" font-size="25" fill="#AEB6C8">Hey, I'm</text>
+<text x="325" y="160" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="800" fill="#F1F3FA">Aditya</text>
+<text x="330" y="204" font-family="Inter,Arial,sans-serif" font-size="25" fill="#AEB6C8">Computer Engineer · AI/ML · Data Science · Developer</text>
+<rect x="330" y="230" width="145" height="38" rx="12" fill="#294A83"/><text x="402" y="255" text-anchor="middle" font-family="Arial" font-size="16" fill="#F1F3FA">Python</text>
+<rect x="490" y="230" width="145" height="38" rx="12" fill="#294A83"/><text x="562" y="255" text-anchor="middle" font-family="Arial" font-size="16" fill="#F1F3FA">React / MERN</text>
+<rect x="650" y="230" width="145" height="38" rx="12" fill="#294A83"/><text x="722" y="255" text-anchor="middle" font-family="Arial" font-size="16" fill="#F1F3FA">Machine Learning</text>
+</svg>

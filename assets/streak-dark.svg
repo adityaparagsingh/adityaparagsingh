@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+ <filter id="s"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="110" rx="28" fill="#191B22"/>
+<circle cx="1155" cy="-15" r="145" fill="#294A83" opacity=".72" filter="url(#s)"/>
+<circle cx="70" cy="100" r="105" fill="url(#g)" opacity=".18"/>
+<rect x="28" y="28" width="8" height="54" rx="4" fill="url(#g)"/>
+<text x="70" y="52" font-family="Inter,Arial,sans-serif" font-size="37" font-weight="750" fill="#F1F3FA">Consistency is the real flex</text>
+<text x="72" y="79" font-family="Inter,Arial,sans-serif" font-size="23" fill="#AEB6C8">Keep showing up. Keep shipping.</text>
+</svg>

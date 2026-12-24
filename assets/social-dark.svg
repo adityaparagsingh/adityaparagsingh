@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+ <filter id="s"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="100" rx="28" fill="#191B22"/>
+<circle cx="1155" cy="-15" r="145" fill="#294A83" opacity=".72" filter="url(#s)"/>
+<circle cx="70" cy="90" r="105" fill="url(#g)" opacity=".18"/>
+<rect x="28" y="28" width="8" height="44" rx="4" fill="url(#g)"/>
+<text x="70" y="48" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="750" fill="#F1F3FA">Find me around the web</text>
+<text x="72" y="72" font-family="Inter,Arial,sans-serif" font-size="23" fill="#AEB6C8">GitHub  ·  LeetCode</text>
+</svg>

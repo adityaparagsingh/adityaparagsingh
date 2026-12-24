@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230">
+<rect width="580" height="230" rx="26" fill="#20232B"/>
+<circle cx="48" cy="48" r="25" fill="#31558E"/><path d="M39 48h18M48 39v18" stroke="#DCE8FF" stroke-width="3" stroke-linecap="round"/>
+<text x="34" y="112" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="750" fill="#F1F3FA">F1 Insight</text>
+<text x="34" y="151" font-family="Inter,Arial,sans-serif" font-size="17" fill="#B4BDCE">A data-driven Formula 1 insights and visualization platform.</text>
+<rect x="34" y="178" width="190" height="34" rx="12" fill="#30394B"/><text x="129" y="201" text-anchor="middle" font-family="Arial" font-size="15" fill="#F1F3FA">React · FastAPI</text>
+</svg>
