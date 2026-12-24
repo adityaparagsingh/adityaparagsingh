@@ -50,19 +50,13 @@
 
 </div>
 
----
-
-## Personalize these project links
-
-The DSA Sheet link is your known repository. The other project cards currently point to your repositories page because I don't have their exact repository URLs. Replace those links with the corresponding project URLs when ready.
-
-## Snake contribution animation (optional)
-
-To add the animated snake from your earlier README, create `.github/workflows/snake.yml` and use a GitHub Action such as `Platane/snk` to generate `output/github-snake-dark.svg`, then reference it here.
-iv>
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7B7&center=true&vCenter=true&width=820&lines=I+don't+use+Arch%2C+btw+%3A);Solving+problems+one+recursion+at+a+time;Full-stack+by+day%2C+DSA+grinder+by+night;git+commit+-m+%22it+compiles%2C+ship+it%22+%F0%9F%9A%80;Turning+coffee+into+code%2C+one+commit+at+a+time+%E2%98%95;Currently+arguing+with+my+own+code+%28and+losing%29;Building+the+web%2C+byte+by+byte" alt="Typing SVG" />
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:323330,100:00C7B7&height=100&section=footer" />
+</p>
 <!-- ![Banner](./githubbanner.png)
 
 <div align="center">
