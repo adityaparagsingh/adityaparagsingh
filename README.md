@@ -2,7 +2,7 @@
 
 <img src="assets/cyber-banner.svg" width="100%" alt="Aditya Parag Singh | Build. Break. Rebuild.">
 
-<img src="https://raw.githubusercontent.com/adityaparagsingh/adityaparagsingh/main/assets/matrix-rain.gif" width="100%" alt="Animated Matrix digital rain">
+<img src="https://raw.githubusercontent.com/adityaparagsingh/adityaparagsingh/main/assets/matrix-rain.svg?v=matrix20261230" width="100%" alt="Animated Matrix digital rain">
 
 <p>
   <a href="https://github.com/adityaparagsingh"><img src="https://img.shields.io/badge/GitHub-Profile-00c853?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
