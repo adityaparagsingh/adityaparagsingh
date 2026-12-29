@@ -3,24 +3,24 @@
 <img src="assets/cyber-banner.svg" width="100%" alt="Aditya Parag Singh | Build. Break. Rebuild.">
 
 <a href="https://dominikscholz.github.io/open-bot-avatar/?avatar=star&state=working">
-  <img src="assets/star.svg" width="88" alt="Star mascot. Click to open its animated working state.">
+  <img src="assets/star.svg" width="76" alt="Star mascot. Click to open its animated working state.">
 </a>
 
 <p>
-  <a href="https://github.com/adityaparagsingh"><img src="https://img.shields.io/badge/GitHub-Profile-e52b42?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://leetcode.com/u/adityaparagsingh/"><img src="https://img.shields.io/badge/LeetCode-Practice-e52b42?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="https://linkedin.com/in/aditya-parag-singh-68576b31a"><img src="https://img.shields.io/badge/LinkedIn-Connect-e52b42?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/adityaparagsingh"><img src="https://img.shields.io/badge/GitHub-Profile-00c853?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://leetcode.com/u/adityaparagsingh/"><img src="https://img.shields.io/badge/LeetCode-Practice-00c853?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="https://linkedin.com/in/aditya-parag-singh-68576b31a"><img src="https://img.shields.io/badge/LinkedIn-Connect-00c853?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 </div>
 
 <img src="assets/cyber-about.svg" width="100%" alt="About Aditya">
 
-## TECH STACK
+## 02 / TECH STACK
 
 <img src="assets/cyber-tools.svg" width="100%" alt="Languages, data and AI, web, backend, databases and tools">
 
-## FEATURED PROJECTS
+## 03 / FEATURED PROJECTS
 
 <table>
 <tr>
@@ -43,7 +43,7 @@
 
 <img src="assets/cyber-stats.svg" width="100%" alt="Activity monitor">
 
-## GITHUB STATS & LANGUAGE GRAPH
+## 04 / GITHUB ANALYTICS
 
 <div align="center">
   <img src="assets/metrics.svg" width="100%" alt="Automatically updated GitHub statistics, most-used programming languages and yearly contribution graph">
@@ -52,9 +52,9 @@
 <p align="center"><sub>Stats and language activity refresh automatically every day through GitHub Actions.</sub></p>
 
 <div align="center">
-  <a href="https://github.com/adityaparagsingh?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-16080c?style=for-the-badge&logo=github&logoColor=ff4055" alt="Explore projects"></a>
+  <a href="https://github.com/adityaparagsingh?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-050b07?style=for-the-badge&logo=github&logoColor=00ff66" alt="Explore projects"></a>
   &nbsp;
-  <a href="https://leetcode.com/u/adityaparagsingh/"><img src="https://img.shields.io/badge/LEETCODE_PROFILE-16080c?style=for-the-badge&logo=leetcode&logoColor=ff4055" alt="LeetCode profile"></a>
+  <a href="https://leetcode.com/u/adityaparagsingh/"><img src="https://img.shields.io/badge/LEETCODE_PROFILE-050b07?style=for-the-badge&logo=leetcode&logoColor=00ff66" alt="LeetCode profile"></a>
 </div>
 
-<p align="center"><sub>BUILD • LEARN • SHIP • REPEAT</sub></p>
+<p align="center"><sub>BUILD / LEARN / REPEAT</sub></p>
