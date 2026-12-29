@@ -2,9 +2,7 @@
 
 <img src="assets/cyber-banner.svg" width="100%" alt="Aditya Parag Singh | Build. Break. Rebuild.">
 
-<a href="https://dominikscholz.github.io/open-bot-avatar/?avatar=star&state=working">
-  <img src="assets/star.svg" width="76" alt="Star mascot. Click to open its animated working state.">
-</a>
+<img src="assets/github-contribution-grid-snake.gif" width="100%" alt="Animated GitHub contribution snake">
 
 <p>
   <a href="https://github.com/adityaparagsingh"><img src="https://img.shields.io/badge/GitHub-Profile-00c853?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
