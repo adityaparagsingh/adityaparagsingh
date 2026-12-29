@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/matrix-rain-gif.yml"
+      - "README.md"
   workflow_dispatch:
 
 permissions:
