@@ -14,5 +14,5 @@
 <g opacity=".55"><text x="960" y="-130">ﾊ ﾐ ﾋ ｰ ｳ ｼ ﾅ ﾓ</text><animateTransform attributeName="transform" type="translate" values="0,-80;0,250" dur="4.1s" repeatCount="indefinite"/></g>
 </g>
 <path d="M0 1H1100M0 169H1100" stroke="#087b37" opacity=".8"/>
-<text x="550" y="92" text-anchor="middle" font-family="monospace" font-size="24" letter-spacing="7" fill="#d5ffe2" opacity=".95">WAKE UP, DEVELOPER</text>
+<text x="550" y="92" text-anchor="middle" font-family="monospace" font-size="24" letter-spacing="7" fill="#d5ffe2" opacity=".95">@adityaparagsingh</text>
 </svg>
