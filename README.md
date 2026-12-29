@@ -5,6 +5,8 @@
   <img src="assets/hero-light.svg" width="100%" alt="Hey, I'm Aditya">
 </picture>
 
+<img src="assets/star.svg" width="88" alt="Star mascot">
+
 <a href="https://github.com/adityaparagsingh">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="17%" alt="GitHub"></picture>
 </a>
