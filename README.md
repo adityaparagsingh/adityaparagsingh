@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://dominikscholz.github.io/open-bot-avatar/?avatar=star&state=working">
-  <img src="assets/star.svg" width="88" alt="Open animated Star avatar in working state">
+  <img src="assets/star-working.gif" width="120" alt="Animated Star bot in working state">
 </a>
 
 <a href="https://github.com/adityaparagsingh">
