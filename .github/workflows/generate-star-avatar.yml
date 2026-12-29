@@ -1,0 +1,42 @@
+name: Generate animated Star avatar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "assets/star.json"
+      - "scripts/generate-star-avatar.mjs"
+      - ".github/workflows/generate-star-avatar.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install renderer and GIF tools
+        run: npm install --no-save open-bot-avatar@0.5.2 sharp gifenc
+      - name: Render animated Star
+        run: node scripts/generate-star-avatar.mjs
+      - name: Commit generated GIF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/star-working.gif
+          if git diff --cached --quiet; then
+            echo "GIF is already up to date."
+          else
+            git commit -m "Generate animated Star avatar"
+            git push
+          fi
