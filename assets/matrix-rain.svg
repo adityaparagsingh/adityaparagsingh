@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="170" viewBox="0 0 1100 170">
+<rect width="1100" height="170" fill="#020704"/>
+<defs><clipPath id="clip"><rect width="1100" height="170"/></clipPath></defs>
+<g clip-path="url(#clip)" font-family="monospace" font-size="16" fill="#00ff66" opacity=".8">
+<g><text x="30" y="-20">0101<tspan x="30" dy="19">1010</tspan><tspan x="30" dy="19">0011</tspan><tspan x="30" dy="19">1100</tspan><animateTransform attributeName="transform" type="translate" values="0,-180;0,260" dur="5s" repeatCount="indefinite"/></text></g>
+<g opacity=".5"><text x="105" y="-80">ﾊ ﾐ ﾋ ｰ ｳ ｼ ﾅ ﾓ</text><animateTransform attributeName="transform" type="translate" values="0,-120;0,240" dur="6s" repeatCount="indefinite"/></g>
+<g><text x="190" y="-30">01001001<tspan x="190" dy="19">01001110</tspan><tspan x="190" dy="19">01000110</tspan><tspan x="190" dy="19">01001111</tspan><animateTransform attributeName="transform" type="translate" values="0,-170;0,260" dur="4.3s" repeatCount="indefinite"/></text></g>
+<g opacity=".55"><text x="290" y="-120">ﾘ ﾎ ﾃ ﾏ ﾈ ﾆ ﾇ</text><animateTransform attributeName="transform" type="translate" values="0,-90;0,250" dur="5.7s" repeatCount="indefinite"/></g>
+<g><text x="390" y="-10">101101<tspan x="390" dy="19">010010</tspan><tspan x="390" dy="19">111000</tspan><tspan x="390" dy="19">001101</tspan><animateTransform attributeName="transform" type="translate" values="0,-160;0,260" dur="4.8s" repeatCount="indefinite"/></text></g>
+<g opacity=".6"><text x="490" y="-100">ｱ ｶ ｻ ﾀ ﾅ ﾊ ﾏ</text><animateTransform attributeName="transform" type="translate" values="0,-110;0,250" dur="6.4s" repeatCount="indefinite"/></g>
+<g><text x="600" y="-40">01010101<tspan x="600" dy="19">00110011</tspan><tspan x="600" dy="19">10101010</tspan><tspan x="600" dy="19">01001100</tspan><animateTransform attributeName="transform" type="translate" values="0,-190;0,260" dur="5.2s" repeatCount="indefinite"/></text></g>
+<g opacity=".5"><text x="720" y="-90">ﾂ ｼ ﾝ ｦ ﾖ ﾗ ﾘ</text><animateTransform attributeName="transform" type="translate" values="0,-100;0,250" dur="4.6s" repeatCount="indefinite"/></g>
+<g><text x="820" y="-20">011001<tspan x="820" dy="19">100110</tspan><tspan x="820" dy="19">010101</tspan><tspan x="820" dy="19">111000</tspan><animateTransform attributeName="transform" type="translate" values="0,-170;0,260" dur="5.9s" repeatCount="indefinite"/></text></g>
+<g opacity=".55"><text x="960" y="-130">ﾊ ﾐ ﾋ ｰ ｳ ｼ ﾅ ﾓ</text><animateTransform attributeName="transform" type="translate" values="0,-80;0,250" dur="4.1s" repeatCount="indefinite"/></g>
+</g>
+<path d="M0 1H1100M0 169H1100" stroke="#087b37" opacity=".8"/>
+<text x="550" y="92" text-anchor="middle" font-family="monospace" font-size="24" letter-spacing="7" fill="#d5ffe2" opacity=".95">WAKE UP, DEVELOPER</text>
+</svg>
