@@ -1,0 +1,72 @@
+name: Generate Matrix Rain GIF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/matrix-rain-gif.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate animated GIF
+        run: |
+          python -m pip install pillow
+          python - <<'PY'
+          from PIL import Image, ImageDraw, ImageFont
+          import random
+
+          random.seed(17)
+          W, H = 1100, 170
+          FRAMES = 30
+          SCALE = 2
+          font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 13)
+          label_font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", 30)
+          glyphs = "01アイウエオカキクケコサシスセソタチツテトナニヌネノ"
+          streams = []
+          for x in range(12, W, 27):
+              streams.append((x, random.randint(-H, H), random.randint(2, 5), random.randint(5, 13)))
+
+          frames = []
+          for frame_no in range(FRAMES):
+              im = Image.new("RGB", (W, H), (2, 7, 4))
+              d = ImageDraw.Draw(im)
+              for x, start, speed, length in streams:
+                  head_y = (start + frame_no * speed) % (H + 110) - 45
+                  for j in range(length):
+                      y = head_y - j * 17
+                      if -15 <= y < H + 5:
+                          ch = random.choice(glyphs)
+                          shade = max(55, 255 - j * 22)
+                          d.text((x, y), ch, font=font, fill=(0, shade, int(shade * .38)))
+              d.line((0, 1, W, 1), fill=(0, 95, 40), width=1)
+              d.line((0, H-2, W, H-2), fill=(0, 95, 40), width=1)
+
+              label = "@adityaparagsingh"
+              bbox = d.textbbox((0, 0), label, font=label_font)
+              tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
+              x0, y0 = (W - tw) // 2, (H - th) // 2 - 2
+              pad_x, pad_y = 22, 13
+              d.rounded_rectangle((x0-pad_x, y0-pad_y, x0+tw+pad_x, y0+th+pad_y),
+                                  radius=5, fill=(2, 10, 6), outline=(0, 180, 70), width=2)
+              d.text((x0, y0), label, font=label_font, fill=(210, 255, 225))
+              frames.append(im)
+
+          frames[0].save("assets/matrix-rain.gif", save_all=True, append_images=frames[1:],
+                         duration=100, loop=0, optimize=True, disposal=2)
+          PY
+      - name: Commit generated GIF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/matrix-rain.gif
+          git diff --cached --quiet || (git commit -m "Generate fresh Matrix rain GIF" && git push)
