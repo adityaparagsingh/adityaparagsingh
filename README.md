@@ -43,13 +43,13 @@
 
 <img src="assets/cyber-stats.svg" width="100%" alt="Activity monitor">
 
-## GITHUB STATS
+## GITHUB STATS & LANGUAGE GRAPH
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityaparagsingh&show_icons=true&hide_border=true&bg_color=0d090b&title_color=ff4055&icon_color=e52b42&text_color=f2e6e8&rank_icon=github" width="49%" alt="GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaparagsingh&layout=compact&hide_border=true&bg_color=0d090b&title_color=ff4055&text_color=f2e6e8" width="49%" alt="Most used languages">
-  <img src="https://streak-stats.demolab.com?user=adityaparagsingh&hide_border=true&background=0D090B&ring=E52B42&fire=FF4055&currStreakLabel=FF4055&sideLabels=F2E6E8&dates=C9AEB3&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub contribution streak">
+  <img src="assets/metrics.svg" width="100%" alt="Automatically updated GitHub statistics, most-used programming languages and yearly contribution graph">
 </div>
+
+<p align="center"><sub>Stats and language activity refresh automatically every day through GitHub Actions.</sub></p>
 
 <div align="center">
   <a href="https://github.com/adityaparagsingh?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-16080c?style=for-the-badge&logo=github&logoColor=ff4055" alt="Explore projects"></a>
